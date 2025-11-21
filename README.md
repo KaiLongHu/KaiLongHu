@@ -20,7 +20,7 @@
 
 这些是我目前正在使用和擅长的技术：
 
-| 领域 | 技术栈 & 工具 | 徽章示例 |
+| 领域 | 技术栈 & 工具 | ~ |
 | :--- | :--- | :--- |
 | **硬件设计** | Verilog, VHDL, P4, FPGA Vendors (Xilinx/Intel) | ![Verilog](https://img.shields.io/badge/Verilog-E34F26?style=for-the-badge&logo=Verilog&logoColor=white) ![VHDL](https://img.shields.io/badge/VHDL-5C6BC0?style=for-the-badge&logo=VHDL&logoColor=white) |
 | **验证 & 自动化** | Cocotb, Python, Shell Script, Makefiles | ![Cocotb](https://img.shields.io/badge/Cocotb-47A248?style=for-the-badge&logo=Conda-Forge&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) |
